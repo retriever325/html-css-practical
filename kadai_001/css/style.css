@@ -1,0 +1,173 @@
+/*================
+PC、スマホ共通スタイル
+=================*/
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0 auto;
+  }
+
+p {
+  font-size: 18px;
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 16px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+header a {
+  text-decoration: none;
+  font-size: 34px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.myprofile {
+  border: solid 1px #000000;
+  padding: 3px 19px;
+}
+
+.menu ul {
+  display: flex;
+  padding: 0;
+}
+
+.menu li {
+  list-style: none;
+  margin: 0 18px;
+}
+
+/* メインビジュアル */
+.main-visual img {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* About */
+#about {
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+h2 {
+  font-size: 34px;
+  text-align: center;
+  padding: 60px 0;
+  margin: 0;
+}
+
+.about-flex {
+  display: flex;
+  align-items: center;
+}
+
+.about-img {
+  margin: 0 auto;
+}
+
+.about-img img {
+  border-radius: 50%;
+  height: 280px;
+  width: 280px;
+}
+
+.about-prof {
+  margin: 0 auto;
+}
+
+.about-prof h3 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.about-prof li {
+  font-size: 18px;
+}
+
+/* Works */
+#works {
+  margin: 0 auto;
+  max-width: 752px;
+}
+
+.works-flex {
+  display: flex;
+  justify-content: center;
+}
+
+.picture {
+  width: 240px;
+  margin:0 8px 60px 8px;
+}
+
+.picture img {
+  width: 100%;
+}
+
+/* フッター */
+footer p {
+  text-align: center;
+}
+
+/*================
+スマートフォン用のスタイル
+=================*/
+@media screen and (max-width: 767px) {
+  /* ヘッダー */
+  header {
+    flex-wrap: wrap;
+  }
+  
+  .myprofile a {
+    font-size: 28px;
+  }
+
+  .menu a {
+    font-size: 21px;
+  }
+
+  /* About */
+  h2 {
+    padding: 40px 0;
+    font-size: 28px;
+  }
+
+  .about-flex {
+    flex-wrap: wrap;
+  }
+
+  .about-prof {
+    padding: 0 30px;
+  }
+
+  .about-prof h3 {
+    margin: 0;
+  }
+
+  /* Works */
+  .works-flex {
+    flex-wrap: wrap;
+  }
+
+  .picture {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .picture p {
+    margin: 0;
+    text-align: center;
+  }
+}
